@@ -1,0 +1,27 @@
+/* comments
+css/html tag selectors or css/html element selectors 
+css properties get colon
+css values - get semi-colon
+class selector - is an attribute and has a value. 
+needs a period infront
+*/
+
+
+body {
+    background-color: rgb(118, 210, 238);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: red;
+}
+
+.item1 {
+    color: red
+}
+
+footer {
+    background-color: gold;
+    text-align: center;
+    padding: 12px;
+}
