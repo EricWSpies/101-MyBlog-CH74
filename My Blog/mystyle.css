@@ -1,0 +1,66 @@
+body{
+    font-family: arial;
+}
+
+header{
+    background-color: black;
+    color:white;
+}
+a{
+    color:white;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.lg-text{
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.sm-text{
+    font-size: 14px;
+    color:gray;
+    text-align: center;
+}
+
+img{
+    max-width: 100%;
+    max-height: 100%;
+    min-width: 100%;
+}
+
+.sm-img{
+    width: 600px;
+}
+
+.card {
+            width: 100px;
+            height: 100px;
+            background-color: coral;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            border-radius: 10px;
+        }
+
+.container {
+            display: flex;
+            justify-content: space-around; /* Distributes space evenly */
+            align-items: center; /* Aligns items in the center */
+            height: 200px;
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+/*
+comments
+
+*/
