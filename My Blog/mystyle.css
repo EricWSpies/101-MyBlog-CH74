@@ -4,10 +4,10 @@ body{
 
 header{
     background-color: black;
-    color:white;
+    color:rgb(29, 142, 146);
 }
 a{
-    color:white;
+    color:rgb(35, 149, 194);
 }
 
 .navigation{
@@ -24,7 +24,7 @@ a{
 
 .sm-text{
     font-size: 14px;
-    color:gray;
+    color:rgb(214, 12, 233);
     text-align: center;
 }
 
@@ -41,22 +41,22 @@ img{
 .card {
             width: 100px;
             height: 100px;
-            background-color: coral;
+            background-color: rgb(112, 185, 112);
             display: flex;
             justify-content: center;
             align-items: center;
             font-size: 18px;
             font-weight: bold;
-            color: white;
+            color: rgb(7, 2, 2);
             border-radius: 10px;
         }
 
 .container {
             display: flex;
-            justify-content: space-around; /* Distributes space evenly */
-            align-items: center; /* Aligns items in the center */
+            justify-content: center; /* Distributes space evenly */
+            align-items: flex-start; /* Aligns items in the center */
             height: 200px;
-            background-color: lightgray;
+            background-color: rgb(160, 76, 76);
             padding: 20px;
         }
 
