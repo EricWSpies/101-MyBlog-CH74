@@ -1,0 +1,33 @@
+.form-container{
+    background-color: lightgray;
+    padding: 20px;
+    margin: 50px;
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+
+}
+
+.input-container label{
+    width: 15%;
+}
+
+.btn-send{
+    padding: 10px;
+    border: 30px;
+    background-color: rgb(158, 198, 245);
+    color: blueviolet;
+    border-radius: 5px;
+    border: none;
+}
+
+.input-container input,
+.input-containter textarea{
+    width: 90%;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+}

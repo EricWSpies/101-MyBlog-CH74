@@ -3,16 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
     <title>Form</title>
 </head>
+
 <body>
     <h1>Form page</h1>
-    <div>
+    <div class="form-container">
         <h2>Contact form Example</h2>
         <p>This is information for the user</p>
-    </div>
+    
     <form>
-        
+        <div class="input-container">
+            <label>Name:</label>
+            <input
+            type="text"
+            placeholder="Enter the name"
+            name="user_name"
+            id="txtName"
+            >
+        </div>
+        <div class="input-container">
+            <label>Password:</label>
+            <input
+            type="password"
+            placeholder="Enter the password"
+            name="user_password"
+            id="txtPassword"
+            >
+        </div>
+        <div class="input-container">
+            <label>Email:</label>
+            <input
+            type="email"
+            placeholder="Enter the email"
+            name="user_Email"
+            id="txtEmail"
+            >
+        </div>
+        <div class="input-container">
+            <label>Message:</label>
+            <textarea
+            placeholder="Enter the message"
+            name="user_Message"
+            id="txtMessage">
+        </textarea>
+        </div>
+        <button class="btn-send">
+            submit
+        </button>
     </form>
+   </div>
+   
 </body>
 </html>
